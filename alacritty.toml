@@ -1,0 +1,23 @@
+[general]
+import = [
+  "~/.config/alacritty/theme/hatsunemiku.toml"
+]
+
+[window]
+padding = { x = 10, y = 10 }
+opacity = 0.5
+blur = true 
+startup_mode = "Maximized"
+decorations = "None"
+
+[scrolling]
+history = 5000
+multiplier = 2 
+
+[font]
+size = 11.0
+offset = { x = 0, y = -2 }
+normal = { family = "M+CodeLat50 Nerd Font Mono", style = "Regular" }
+bold = { family = "M+CodeLat50 Nerd Font Mono", style = "Bold" }
+italic = { family = "M+CodeLat50 Nerd Font Mono", style = "Italic" }
+bold_italic = { family = "M+CodeLat50 Nerd Font Mono", style = "Bold Italic" }
